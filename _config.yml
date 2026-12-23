@@ -1,0 +1,5 @@
+title: DSC 40B | Winter 2027
+description: Theoretical Foundations of Data Science II at UC San Diego
+markdown: kramdown
+exclude:
+  - README.md

@@ -1,0 +1,38 @@
+# Tentative sequence. The lecture number matches the first two characters
+# of your file name: e.g. lectures/02-slides.pdf.
+- number: "01"
+  topic: Introduction to DSC 40B
+- number: "02"
+  topic: Asymptotic time complexity
+- number: "03"
+  topic: Best-case, worst-case and expected running time
+- number: "04"
+  topic: Recurrences and binary search
+- number: "05"
+  topic: Analyzing recursive algorithms
+- number: "06"
+  topic: Sorting algorithms
+- number: "07"
+  topic: Selection and partition-based algorithms
+- number: "08"
+  topic: Binary search trees
+- number: "09"
+  topic: Hashing
+- number: "10"
+  topic: Graph theory and representations
+- number: "11"
+  topic: Breadth-first search
+- number: "12"
+  topic: Unweighted shortest paths
+- number: "13"
+  topic: Depth-first search and topological ordering
+- number: "14"
+  topic: Weighted shortest paths and Bellman–Ford
+- number: "15"
+  topic: Dijkstra's algorithm
+- number: "16"
+  topic: Minimum spanning trees and Prim's algorithm
+- number: "17"
+  topic: Kruskal's algorithm and applications
+- number: "18"
+  topic: Complexity theory and course review

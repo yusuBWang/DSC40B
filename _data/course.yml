@@ -1,0 +1,17 @@
+# Edit these fields when the course logistics are confirmed.
+course: DSC 40B
+title: Theoretical Foundations of Data Science II
+quarter: Winter 2027
+institution: UC San Diego
+instructor: Prof. Yusu Wang
+instructor_url: https://yusu.belkin-wang.org/
+email: yusuwang@ucsd.edu
+office: HDSI 446
+lecture_time: To be announced
+lecture_location: To be announced
+discussion: To be announced
+# Paste the actual Winter 2027 course URLs between the quotes.
+# Leave a field blank until ready. Never use last quarter's course links.
+campuswire: ""
+gradescope: ""
+canvas: ""

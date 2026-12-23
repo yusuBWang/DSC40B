@@ -1,0 +1,116 @@
+---
+layout: default
+title: Home
+nav: home
+---
+{% assign c = site.data.course %}
+<section class="hero">
+  <p class="eyebrow">{{ c.course | escape }} / {{ c.quarter | escape }}</p>
+  <h1>{{ c.title | escape }}</h1>
+  <p class="hero-instructor">Instructor: <a href="{{ c.instructor_url | escape }}">{{ c.instructor | escape }}</a></p>
+  <div class="course-meta">
+    <div><span>Lectures</span><strong>{{ c.lecture_time | escape }}</strong><span>{{ c.lecture_location | escape }}</span></div>
+    <div><span>Discussion</span><strong>{{ c.discussion | escape }}</strong></div>
+  </div>
+  <div class="course-links" aria-label="Course platforms">
+    {% if c.campuswire and c.campuswire != "" %}<a class="platform-link" href="{{ c.campuswire | escape }}">Campuswire ↗</a>{% else %}<span class="platform-pending">Campuswire <small>Link pending</small></span>{% endif %}
+    {% if c.gradescope and c.gradescope != "" %}<a class="platform-link" href="{{ c.gradescope | escape }}">Gradescope ↗</a>{% else %}<span class="platform-pending">Gradescope <small>Link pending</small></span>{% endif %}
+    {% if c.canvas and c.canvas != "" %}<a class="platform-link" href="{{ c.canvas | escape }}">Canvas ↗</a>{% else %}<span class="platform-pending">Canvas <small>Link pending</small></span>{% endif %}
+  </div>
+</section>
+<nav class="section-nav" aria-label="On this page">
+  <a href="#announcements">Announcements</a><a href="#lectures">Lecture materials</a><a href="#homework">Homework</a><a href="#staff">Staff &amp; office hours</a>
+</nav>
+<section id="announcements" class="content-section">
+  <h2>Announcements</h2>
+  <div class="announcement">{% capture announcements %}{% include announcements.md %}{% endcapture %}{{ announcements | markdownify }}</div>
+</section>
+<section id="lectures" class="content-section">
+  <div class="section-heading"><h2>Lecture schedule and materials</h2><span class="muted">Tentative topic order</span></div>
+  <p class="muted">Slides and notes will be available here as they are posted.</p>
+  {% assign files = site.static_files | sort: "name" %}
+  {% assign known_numbers = site.data.lectures | map: "number" %}
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col" class="lecture-number">Lecture</th><th scope="col">Topic</th><th scope="col">Materials</th></tr></thead>
+    <tbody>
+      {% for lecture in site.data.lectures %}
+      <tr><td class="number">{{ lecture.number }}</td><td>{{ lecture.topic | escape }}</td><td>
+        {% assign has_material = false %}
+        {% assign expected_prefix = lecture.number | append: "-" %}
+        {% for file in files %}
+          {% assign folder = file.path | slice: 0, 10 %}
+          {% assign prefix = file.name | slice: 0, 3 %}
+          {% assign ext = file.extname | downcase %}
+          {% if folder == "/lectures/" and prefix == expected_prefix %}
+            {% if ext == ".pdf" or ext == ".pptx" or ext == ".ppt" %}
+            {% assign has_material = true %}
+            <a class="file-link" href="{{ file.path | remove_first: '/' | uri_escape }}">{{ file.name | remove_first: expected_prefix | escape }}</a>
+            {% endif %}
+          {% endif %}
+        {% endfor %}
+        {% unless has_material %}<span class="muted">—</span>{% endunless %}
+        </td></tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+  {% assign has_other = false %}
+  {% capture other_links %}{% for file in files %}
+    {% assign folder = file.path | slice: 0, 10 %}
+    {% assign ext = file.extname | downcase %}
+    {% assign number = file.name | slice: 0, 2 %}
+    {% assign dash = file.name | slice: 2, 1 %}
+    {% if folder == "/lectures/" %}
+      {% if ext == ".pdf" or ext == ".pptx" or ext == ".ppt" %}
+        {% assign matched = false %}
+        {% if dash == "-" and known_numbers contains number %}{% assign matched = true %}{% endif %}
+        {% unless matched %}
+        {% assign has_other = true %}<li><a href="{{ file.path | remove_first: '/' | uri_escape }}">{{ file.name | escape }}</a></li>
+        {% endunless %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}{% endcapture %}
+  {% if has_other %}<h3>Additional lecture materials</h3><ul>{{ other_links }}</ul>{% endif %}
+</section>
+<section id="homework" class="content-section">
+  <h2>Homework</h2>
+  <p class="muted">Assignments will be posted here. Submit them through the course Gradescope.</p>
+  {% assign hw_numbers = site.data.homework | map: "number" %}
+  <div class="table-wrap"><table>
+  <thead><tr><th scope="col">Assignment</th><th scope="col">Due date</th><th scope="col">Files</th></tr></thead>
+  <tbody>
+  {% for hw in site.data.homework %}
+    <tr><td>{{ hw.title | escape }}</td><td>{{ hw.due | escape }}</td><td>
+    {% assign has_hw = false %}{% assign expected_prefix = hw.number | append: "-" %}
+    {% for file in files %}
+      {% assign folder = file.path | slice: 0, 10 %}{% assign ext = file.extname | downcase %}{% assign prefix = file.name | slice: 0, 3 %}
+      {% if folder == "/homework/" and prefix == expected_prefix %}
+        {% if ext == ".pdf" or ext == ".pptx" or ext == ".ppt" or ext == ".zip" or ext == ".ipynb" or ext == ".py" %}
+          {% assign has_hw = true %}<a class="file-link" href="{{ file.path | remove_first: '/' | uri_escape }}">{{ file.name | remove_first: expected_prefix | escape }}</a>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+    {% unless has_hw %}<span class="muted">Not posted</span>{% endunless %}
+    </td></tr>
+  {% endfor %}
+  </tbody></table></div>
+  {% assign has_other_hw = false %}
+  {% capture extra_hw %}{% for file in files %}
+    {% assign folder = file.path | slice: 0, 10 %}{% assign ext = file.extname | downcase %}{% assign number = file.name | slice: 0, 2 %}{% assign dash = file.name | slice: 2, 1 %}
+    {% if folder == "/homework/" %}
+      {% if ext == ".pdf" or ext == ".pptx" or ext == ".ppt" or ext == ".zip" or ext == ".ipynb" or ext == ".py" %}
+        {% assign matched = false %}{% if dash == "-" and hw_numbers contains number %}{% assign matched = true %}{% endif %}
+        {% unless matched %}{% assign has_other_hw = true %}<li><a href="{{ file.path | remove_first: '/' | uri_escape }}">{{ file.name | escape }}</a></li>{% endunless %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}{% endcapture %}
+  {% if has_other_hw %}<h3>Additional assignments and files</h3><ul>{{ extra_hw }}</ul>{% endif %}
+</section>
+<section id="staff" class="content-section">
+  <h2>Course staff &amp; office hours</h2>
+  <div class="staff-info">
+    <h3>Instructor</h3>
+    <p><a href="{{ c.instructor_url | escape }}">{{ c.instructor | escape }}</a><br><a href="mailto:{{ c.email | escape }}">{{ c.email | escape }}</a><br>Office: {{ c.office | escape }}</p>
+    {% capture staff %}{% include staff.md %}{% endcapture %}{{ staff | markdownify }}
+  </div>
+</section>

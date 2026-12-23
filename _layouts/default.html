@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ page.title | escape }} · {{ site.data.course.course | escape }} · {{ site.data.course.quarter | escape }}</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><span class="brand-course">{{ site.data.course.course | escape }}</span><span class="brand-quarter">{{ site.data.course.quarter | escape }} · {{ site.data.course.institution | escape }}</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html"{% if page.nav == 'home' %} aria-current="page"{% endif %}>Home</a>
+        <a href="syllabus.html"{% if page.nav == 'syllabus' %} aria-current="page"{% endif %}>Syllabus</a>
+        <a href="practice.html"{% if page.nav == 'practice' %} aria-current="page"{% endif %}>Practice</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="footer-inner"><span>{{ site.data.course.course | escape }} · {{ site.data.course.quarter | escape }}</span><span>Halıcıoğlu Data Science Institute · UC San Diego</span></div>
+  </footer>
+</body>
+</html>

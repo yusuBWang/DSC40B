@@ -1,0 +1,5 @@
+# Optional: add a row when you know an assignment's title and due date.
+# The number should match its filename prefix (e.g. 01-homework.pdf).
+- number: "01"
+  title: Homework 1
+  due: To be announced
