@@ -87,8 +87,8 @@ Everyone will be graded according to the same fixed weighting:
 |:--|--:|
 | Midterm 1 | 35% |
 | Midterm 2 | 35% |
-| Quizzes | 12% |
-| Homework (graded on effort) | 12% |
+| Quizzes | 10% |
+| Homework (graded on effort) | 14% |
 | SuperHW (graded on correctness) | 6% |
 | **Total** | **100%** |
 
@@ -144,33 +144,33 @@ For example, if your original Midterm 1 score is 50% and Midterm 2 score is 60%,
 
 ## Homework
 
-Regular homework accounts for **12%** of your overall grade. We plan to assign eight regular homework assignments during the quarter, to be submitted through Gradescope. Assignments will normally be due at 11:59 PM on the Tuesday after they are posted, and will usually be available for approximately one week. Always consult the posted deadline for each assignment, since there may be exceptions.
+Homework is worth 14% of your overall grade. There will be eight regular homework assignments during the quarter. Problems may be worth different numbers of points, depending on how much work is involved; the assignment will indicate the points for each problem.
 
-### Grading based on effort
+Unless we say otherwise, homework is submitted on Gradescope by 11:59 PM on the following Tuesday. You'll generally get about a week to work on each assignment.
 
-Individual regular homework problems are graded pass/fail based on the effort demonstrated in your solution, rather than the correctness of your final answer. Problems that require more work may carry more points, as indicated on the assignment. Your combined homework score accounts for 12% of your overall course grade.
+### Homeworks are graded on effort, not correctness
 
-A well-reasoned and sincere attempt can receive full points even if its final answer is incorrect. Conversely, a correct answer that fails to demonstrate a meaningful attempt or sufficient reasoning may receive no points. The purpose is to encourage you to work through the material and develop your own understanding without being penalized for mistakes made while learning.
+We grade each regular homework problem on a pass/fail basis according to the effort you put into solving it. An incorrect solution can receive all the available points if it shows a genuine attempt at the problem. Conversely, simply providing the right answer without showing much work can earn you no points.
 
-### Handwritten solutions
+### Homeworks must be handwritten
 
-For written homework problems, you must prepare your solutions by hand unless the problem explicitly permits another format. Handwriting on a tablet is acceptable, and you may insert an image of the problem statement. Typed answers, including typeset LaTeX solutions and computer-generated written responses, are not accepted unless an approved OSD accommodation allows them.
+Please write out your solutions by hand, except when a problem specifically permits another format. Writing on a tablet is perfectly fine, and feel free to include a screenshot of the question in your submission. Written answers produced by a computer, including those typeset using LaTeX, won't be accepted unless you have an approved OSD accommodation.
 
-Programming questions that explicitly ask you to submit Python code are an exception: submit the requested code in typed form.
+Why this return to the stone ages? AI tools have become very good at producing polished solutions to homework assignments, and we don't want submitting homework to turn into an exercise in copying and pasting those solutions. Although you can use AI to help you understand the material, writing out the reasoning yourself at least gives you an opportunity to think about what you're doing!
 
-The handwritten requirement is intended to encourage students to engage directly with the problems and reasoning rather than copy computer-generated answers.
+Of course, some homework problems ask you to submit Python programs. For those problems, when the instructions permit it, you should type your code rather than write it out by hand.
 
 ### Collaboration and AI
 
-You are encouraged to discuss homework problems and approaches with other students. However, the work you submit must be your own writing, reflecting your own reasoning. You may use AI tools to help you understand the problems, but you must develop and write your own solutions.
+We encourage you to talk through the homework with other students, but the solutions you hand in need to be written independently, in your own words. The same principle applies when you use tools such as ChatGPT: it's fine to seek help understanding an idea or a problem, but you need to work out and write your own solution.
 
-Homework is assessed on effort, so using AI to supply an answer instead of engaging with a problem is counterproductive. A solution with little evidence of your own reasoning may receive no points, even if it is correct. If you are uncertain whether a type of collaboration or AI assistance is appropriate, ask the course staff on Campuswire.
+Remember the reason we grade on effort rather than getting the right answer: there is little incentive to ask an AI to do the homework for you. If you seriously try to solve the problem yourself, you can earn the full points even when you make mistakes. Copying a supplied answer, on the other hand, may earn you nothing if your work doesn't demonstrate the effort we are looking for.
 
-All work is subject to UC San Diego's [Academic Integrity standards](https://academicintegrity.ucsd.edu/).
+When in doubt about whether a particular form of help or collaboration is appropriate, ask the course staff on Campuswire. All submissions must comply with [UC San Diego's Academic Integrity standards](https://academicintegrity.ucsd.edu/).
 
 ### Slip days
 
-You have **four slip days in total** for regular homework assignments during the quarter. See [Slip days and late policy](#slip-days-and-late-policy) for details.
+You have four slip days to use on regular homework over the course of the quarter. See [Slip days and late policy](#slip-days-and-late-policy) for the details. You cannot use slip days for the SuperHW.
 
 ## SuperHW
 
@@ -184,7 +184,9 @@ The SuperHW deadline will be announced on the [Home page](index.html) and on Gra
 
 ## Quizzes
 
-Quizzes contribute **12%** of the overall course grade. Quizzes are graded based on correctness, with the scores earned contributing to the quiz component of your final grade. Quizzes are not graded pass/fail. The quiz schedule will be announced as the quarter progresses.
+Quizzes contribute **10%** of the overall course grade and are graded based on correctness. The quiz schedule will be announced as the quarter progresses.
+
+Your **lowest quiz score will be dropped** when your overall quiz grade is calculated. If you miss a quiz without a doctor's note, you will receive a zero for that quiz. If you miss a quiz and have a doctor's note, please reach out to the instructor with the doctor's note.
 
 Quizzes are short, multiple-choice assessments of recently covered lecture material. They are administered in person, on paper, during the first 30 minutes of a scheduled discussion section. During the remaining discussion time, the course staff will review the quiz and address questions about the material.
 
@@ -271,7 +273,7 @@ For a prolonged illness or emergency that affects your participation for more th
 
 ### What if I forgot to submit a homework?
 
-If the 24-hour grace period has not expired and you have a slip day available, you can submit the homework late. After that period, or after you have used all four slip days, overdue homework cannot be accepted under the regular late policy. Solutions may already have been distributed. Because homework counts for 12% of the course grade, a missed homework affects that component.
+If the 24-hour grace period has not expired and you have a slip day available, you can submit the homework late. After that period, or after you have used all four slip days, overdue homework cannot be accepted under the regular late policy. Solutions may already have been distributed. Because homework counts for 14% of the course grade, a missed homework affects that component.
 
 ### Will I be able to enroll if I am on the waitlist?
 
