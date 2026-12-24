@@ -188,9 +188,7 @@ Quizzes contribute **10%** of the overall course grade and are graded based on c
 
 Your **lowest quiz score will be dropped** when your overall quiz grade is calculated. If you miss a quiz without a doctor's note, you will receive a zero for that quiz. If you miss a quiz and have a doctor's note, please reach out to the instructor with the doctor's note.
 
-Quizzes are short, multiple-choice assessments of recently covered lecture material. They are administered in person, on paper, during the first 30 minutes of a scheduled discussion section. During the remaining discussion time, the course staff will review the quiz and address questions about the material.
-
-Typically, a quiz covers the material associated with the homework due the following day. As with a midterm, you may bring one physical, double-sided, 8.5 × 11-inch sheet of notes.
+Quizzes are short, multiple-choice assessments of recently covered lecture material. They are administered in person during the last 10 minutes of a certain regular class (so it is in class). Typically, a quiz covers the material from recent lectures. 
 
 The purpose of quizzes is to help you review material frequently, check your understanding, and keep up with the lectures. The [Practice page](practice.html) has additional ungraded interactive exercises you can use to prepare.
 
